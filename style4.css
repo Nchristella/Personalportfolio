@@ -1,0 +1,245 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #0d0d0d; /* Default dark mode */
+  color: #fff;
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 10%;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e63946;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Toggle Button */
+#mode-toggle {
+  margin-right: 1rem;
+  background: transparent;
+  border: 1px solid #e63946;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #e63946;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+#mode-toggle:hover {
+  background: #e63946;
+  color: #fff;
+}
+
+.btn-primary {
+  background: #e63946;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #ff4757;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  border: 1px solid #e63946;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  color: #e63946;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: #e63946;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 10%;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #e63946;
+}
+
+.hero-text h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-img img {
+  width: 250px;
+  border-radius: 50%;
+  border: 4px solid #e63946;
+}
+
+/* Sections */
+section {
+  padding: 3rem 10%;
+}
+
+.skills-grid,
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.skill-card,
+.project-card {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project-links {
+  margin-top: 1rem;
+}
+
+/* Contact Form */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #111;
+  color: #fff;
+}
+
+/* ------------------------- */
+/* LIGHT MODE STYLES BELOW   */
+/* ------------------------- */
+body:not(.dark-mode) {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body:not(.dark-mode) .navbar {
+  background-color: #f5f5f5;
+}
+
+body:not(.dark-mode) .nav-links a,
+body:not(.dark-mode) .logo {
+  color: #000000;
+}
+
+body:not(.dark-mode) .btn-primary {
+  background: #e63946;
+  color: #fff;
+}
+
+body:not(.dark-mode) .btn-secondary {
+  border: 1px solid #e63946;
+  color: #e63946;
+  background: transparent;
+}
+
+body:not(.dark-mode) #mode-toggle {
+  border: 1px solid #e63946;
+  color: #e63946;
+}
+
+body:not(.dark-mode) .skill-card,
+body:not(.dark-mode) .project-card {
+  background: #f0f0f0;
+}
+
+body:not(.dark-mode) .contact-form input,
+body:not(.dark-mode) .contact-form textarea {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #ccc;
+}
+
+body:not(.dark-mode) footer {
+  background-color: #f5f5f5;
+  color: #000000;
+}
+
+/* Skill & Project Card Hover Effects */
+.skill-card, .project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover, .project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: Highlight active nav link */
+.nav-links a.active {
+  color: #f39c12; /* a subtle highlight color */
+  font-weight: 600;
+}
